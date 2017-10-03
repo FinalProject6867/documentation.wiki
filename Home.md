@@ -7,3 +7,4 @@ Papers + Datasets:
 * "Google Grasping Dataset" (https://sites.google.com/site/brainrobotdata/home/grasping-dataset) "650,000 examples of robot grasping attempts.  The examples are grouped into batches that have identical feature keys"
 * "Google Pouring Dataset" (https://sites.google.com/site/brainrobotdata/home/pouring-dataset) "We report results on two demonstrated tasks: door opening and liquid pouring. We collected about a dozen training videos for each task using a smart phone" (I think?)
 * "Google Pushing Dataset" (https://sites.google.com/site/brainrobotdata/home/push-dataset) "59,000 examples of robot pushing motions, including one training set (train) and two test sets of previously seen (testseen) and unseen (testnovel) objects."
+* Using Geometry to Detect Grasps in 3D Point Clouds https://arxiv.org/abs/1501.03100
